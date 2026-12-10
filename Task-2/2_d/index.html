@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Working of HTML Frames</title>
+</head>
+<frameset cols="33%, 34%, 33%">
+    <!-- First Frame: Image -->
+    <frame src="frame1_image.html" name="imageFrame" noresize>
+
+    <!-- Second Frame: Paragraph -->
+    <frame src="frame2_paragraph.html" name="textFrame" noresize>
+
+    <!-- Third Frame: Hyperlink -->
+    <frame src="frame3_link.html" name="linkFrame" noresize>
+
+    <noframes>
+        <body>
+            <p>Your browser does not support frames.</p>
+        </body>
+    </noframes>
+</frameset>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Tables</title>
+</head>
+<body>
+
+    <h1>Working of Tables in HTML</h1>
+    <p>Tables organize data into rows and columns using the <b>&lt;table&gt;</b> tag.</p>
+
+    <h2>1. Basic Table with border, &lt;tr&gt;, &lt;th&gt;, and &lt;td&gt;</h2>
+    <table border="1">
+        <tr>
+            <th>Roll No</th>
+            <th>Student Name</th>
+            <th>Course</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Karthik</td>
+            <td>Information Technology</td>
+        </tr>
+    </table>
+
+    <h2>2. Table Using rowspan and colspan Attributes</h2>
+    <p><b>colspan</b> merges cells horizontally across columns, while <b>rowspan</b> merges cells vertically across rows.</p>
+
+    <table border="1">
+        <tr>
+            <th colspan="4">Weekly Lab Timetable</th>
+        </tr>
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>HTML Lab</td>
+            <td>Python</td>
+            <td rowspan="2">Project Work</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td colspan="2">Web Development Workshop</td>
+        </tr>
+    </table>
+
+</body>
+</html>
