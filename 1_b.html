@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<head>
+    <title>HTML Hyperlinks</title>
+</head>
+<body>
+
+    <h1 id="top">Working of Hyperlinks in HTML</h1>
+    <p>Hyperlinks are created using the <b>&lt;a&gt; (anchor)</b> tag to connect one web page to another page or section.</p>
+
+    <h2>1. The href Attribute (Destination)</h2>
+    <p>The <b>href</b> attribute specifies the URL or destination address of the link.</p>
+    <ul>
+        <li>
+            <b>Encyclopedia Link:</b> 
+            <a href="https://wikipedia.org">Visit Wikipedia</a>
+        </li>
+        <li>
+            <b>Programming Documentation Link:</b> 
+            <a href="https://python.org">Visit Python Official Website</a>
+        </li>
+        <li>
+            <b>Developer Platform Link:</b> 
+            <a href="https://github.com">Visit GitHub</a>
+        </li>
+        <li>
+            <b>Internal Page Section Link:</b> 
+            <a href="#target-section">Jump to Target Attribute Section</a>
+        </li>
+    </ul>
+
+    <h2 id="target-section">2. The target Attribute (Where to Open)</h2>
+    <p>The <b>target</b> attribute defines where the linked document will open.</p>
+    <ul>
+        <li>
+            <b>_self (Default):</b> Opens the link in the same browser tab. <br>
+            <a href="https://google.com" target="_self">Open Google in Same Tab (_self)</a>
+        </li>
+        <li>
+            <b>_blank:</b> Opens the link in a new browser tab or window. <br>
+            <a href="https://w3schools.com" target="_blank">Open W3Schools in New Tab (_blank)</a>
+        </li>
+        <li>
+            <b>_parent:</b> Opens the link in the parent frame (used with iframes). <br>
+            <a href="https://mozilla.org" target="_parent">Open MDN Web Docs in Parent Frame (_parent)</a>
+        </li>
+        <li>
+            <b>_top:</b> Opens the link in the full body of the window, breaking out of all frames. <br>
+            <a href="https://geeksforgeeks.org" target="_top">Open GeeksforGeeks in Full Window (_top)</a>
+        </li>
+    </ul>
+
+</body>
+</html>
