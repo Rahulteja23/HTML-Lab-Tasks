@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wanderlust Chronicles - Travel Blog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c5e4f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #1f4439;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 15px;
+        }
+
+        article {
+            flex: 3;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #e2eee8;
+            padding: 20px;
+            border-radius: 8px;
+            height: fit-content;
+        }
+
+        aside a {
+            color: #2c5e4f;
+        }
+
+        aside li {
+            margin-bottom: 12px;
+        }
+
+        figure {
+            margin: 15px 0;
+        }
+
+        img, video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            text-align: center;
+            font-style: italic;
+            color: #555;
+        }
+
+        footer {
+            background-color: #2c5e4f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #ffd166;
+        }
+
+        a:focus-visible {
+            outline: 3px solid orange;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Landmark -->
+
+    <header id="home">
+        <h1>Wanderlust Chronicles</h1>
+        <p>Discover the beauty of Incredible India</p>
+    </header>
+
+    <!-- Navigation Bar -->
+
+    <nav aria-label="Main Navigation">
+
+        <a href="#home" title="Go to Home">
+            Home
+        </a>
+
+        <a href="#travel" title="Read Travel Article">
+            Travel Article
+        </a>
+
+        <a href="#contact" title="View Contact Information">
+            Contact
+        </a>
+
+    </nav>
+
+    <!-- Main Content Landmark -->
+
+    <main id="main-content">
+
+        <!-- Article Section -->
+
+        <article id="travel">
+
+            <section aria-labelledby="article-heading">
+
+                <h2 id="article-heading">
+                    Exploring the Beauty of Araku Valley
+                </h2>
+
+                <p>
+                    Araku Valley is a beautiful hill station located
+                    in the Eastern Ghats of Andhra Pradesh.
+                    It is famous for its green mountains,
+                    coffee plantations, waterfalls and pleasant climate.
+                    It is an excellent destination for nature lovers
+                    and adventure enthusiasts.
+                </p>
+
+                <!-- Image with Accessibility Attributes -->
+
+                <figure>
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Arakku_Valley.jpg"
+                         alt="Green hills and mountains of Araku Valley under a blue sky"
+                         title="Beautiful Araku Valley"
+                         width="640">
+
+                    <figcaption>
+                        Scenic view of Araku Valley.
+                        Photo by
+                        <a href="https://commons.wikimedia.org/wiki/File:Arakku_Valley.jpg">
+                            Manojz Kumar
+                        </a>
+                        -
+                        <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                            CC BY-SA 4.0
+                        </a>
+                    </figcaption>
+
+                </figure>
+
+                <p>
+                    Visitors can explore Borra Caves, enjoy
+                    locally grown coffee, experience tribal culture
+                    and discover the natural beauty of the region.
+                </p>
+
+            </section>
+
+            <!-- Multimedia Section -->
+
+            <section aria-labelledby="video-heading">
+
+                <h3 id="video-heading">
+                    Experience the Beauty of Nature
+                </h3>
+
+                <p>Watch this sample nature video:</p>
+
+                <video width="640"
+                       height="360"
+                       controls
+                       preload="metadata"
+                       title="Nature video showing a flower"
+                       aria-label="Sample nature video">
+
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                            type="video/mp4">
+
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+                            type="video/webm">
+
+                    Your browser does not support the video tag.
+
+                </video>
+
+            </section>
+
+        </article>
+
+        <!-- Aside Section -->
+
+        <aside aria-labelledby="related-heading">
+
+            <h2 id="related-heading">Related Posts</h2>
+
+            <ul>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Borra_Caves"
+                       title="Learn about Borra Caves"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Exploring Borra Caves
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Lambasingi"
+                       title="Learn about Lambasingi"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Lambasingi - Kashmir of Andhra
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Gandikota"
+                       title="Learn about Gandikota"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Gandikota - Grand Canyon of India
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Visakhapatnam"
+                       title="Explore Visakhapatnam"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Exploring Visakhapatnam
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+    </main>
+
+    <!-- Footer Landmark -->
+
+    <footer id="contact">
+
+        <p>&copy; 2026 Wanderlust Chronicles. All rights reserved.</p>
+
+        <p>
+            Contact:
+            <a href="mailto:travel@example.com"
+               title="Send an email">
+                travel@example.com
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.incredibleindia.gov.in/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Visit the official tourism website">
+                Incredible India - Official Tourism Website
+            </a>
+        </p>
+
+        <p>
+            <a href="#home" title="Return to the top">
+                Back to Top
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

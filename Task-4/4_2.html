@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 550px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #234e70;
+        }
+
+        fieldset {
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #234e70;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+
+        input:not([type="radio"]):not([type="checkbox"]),
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input:focus, select:focus {
+            outline: 2px solid #234e70;
+        }
+
+        .options {
+            margin-bottom: 15px;
+        }
+
+        .required {
+            color: red;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: #234e70;
+        }
+
+        button[type="reset"] {
+            background-color: #c0392b;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        #message {
+            color: green;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>User Registration Form</h1>
+
+        <p>Fields marked with * are mandatory.</p>
+
+        <form id="registrationForm">
+
+            <!-- 1. Personal Information -->
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <!-- Full Name -->
+
+                <label for="name">
+                    Full Name <span class="required">*</span>
+                </label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your full name"
+                       autocomplete="name"
+                       required
+                       aria-required="true">
+
+                <!-- Email -->
+
+                <label for="email">
+                    Email Address <span class="required">*</span>
+                </label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       autocomplete="email"
+                       required
+                       aria-required="true">
+
+                <!-- Date of Birth -->
+
+                <label for="dob">
+                    Date of Birth <span class="required">*</span>
+                </label>
+
+                <input type="date"
+                       id="dob"
+                       name="dob"
+                       required
+                       aria-required="true">
+
+                <!-- Gender -->
+
+                <fieldset>
+                    <legend>
+                        Gender <span class="required">*</span>
+                    </legend>
+
+                    <input type="radio"
+                           id="male"
+                           name="gender"
+                           value="male"
+                           required
+                           aria-required="true">
+
+                    <label for="male">Male</label>
+
+                    <input type="radio"
+                           id="female"
+                           name="gender"
+                           value="female"
+                           required
+                           aria-required="true">
+
+                    <label for="female">Female</label>
+
+                    <input type="radio"
+                           id="other"
+                           name="gender"
+                           value="other"
+                           required
+                           aria-required="true">
+
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <!-- Country -->
+
+                <label for="country">
+                    Country <span class="required">*</span>
+                </label>
+
+                <select id="country"
+                        name="country"
+                        required
+                        aria-required="true">
+
+                    <option value="">Select your country</option>
+                    <option value="India">India</option>
+                    <option value="USA">United States</option>
+                    <option value="UK">United Kingdom</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+            </fieldset>
+
+            <!-- 2. Account Information -->
+
+            <fieldset>
+
+                <legend>Account Information</legend>
+
+                <!-- Password -->
+
+                <label for="password">
+                    Password <span class="required">*</span>
+                </label>
+
+                <input type="password"
+                       id="password"
+                       name="password"
+                       placeholder="Enter at least 6 characters"
+                       minlength="6"
+                       autocomplete="new-password"
+                       required
+                       aria-required="true"
+                       aria-describedby="passwordHint">
+
+                <small id="passwordHint">
+                    Password must contain at least 6 characters.
+                </small>
+
+                <br><br>
+
+                <!-- Confirm Password -->
+
+                <label for="confirmPassword">
+                    Confirm Password <span class="required">*</span>
+                </label>
+
+                <input type="password"
+                       id="confirmPassword"
+                       name="confirmPassword"
+                       placeholder="Re-enter your password"
+                       minlength="6"
+                       autocomplete="new-password"
+                       required
+                       aria-required="true">
+
+            </fieldset>
+
+            <!-- 3. Technical Skills -->
+
+            <fieldset>
+
+                <legend>Technical Skills</legend>
+
+                <div class="options">
+
+                    <input type="checkbox"
+                           id="html"
+                           name="skills"
+                           value="HTML">
+                    <label for="html">HTML</label>
+
+                    <br>
+
+                    <input type="checkbox"
+                           id="css"
+                           name="skills"
+                           value="CSS">
+                    <label for="css">CSS</label>
+
+                    <br>
+
+                    <input type="checkbox"
+                           id="javascript"
+                           name="skills"
+                           value="JavaScript">
+                    <label for="javascript">JavaScript</label>
+
+                    <br>
+
+                    <input type="checkbox"
+                           id="python"
+                           name="skills"
+                           value="Python">
+                    <label for="python">Python</label>
+
+                    <br>
+
+                    <input type="checkbox"
+                           id="java"
+                           name="skills"
+                           value="Java">
+                    <label for="java">Java</label>
+
+                </div>
+
+            </fieldset>
+
+            <!-- 4. Profile Photo -->
+
+            <fieldset>
+
+                <legend>Profile Photo</legend>
+
+                <label for="photo">
+                    Upload Profile Photo
+                </label>
+
+                <input type="file"
+                       id="photo"
+                       name="photo"
+                       accept="image/*"
+                       aria-describedby="photoHint">
+
+                <small id="photoHint">
+                    Select an image from your device.
+                </small>
+
+            </fieldset>
+
+            <!-- 5. Submit and Reset Buttons -->
+
+            <div class="buttons">
+
+                <button type="submit"
+                        title="Submit registration form">
+                    Register
+                </button>
+
+                <button type="reset"
+                        title="Clear all form fields">
+                    Reset
+                </button>
+
+            </div>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </main>
+
+    <!-- JavaScript Validation -->
+
+    <script>
+
+        const form = document.getElementById("registrationForm");
+        const password = document.getElementById("password");
+        const confirmPassword = document.getElementById("confirmPassword");
+        const message = document.getElementById("message");
+
+        function validatePassword() {
+
+            if (password.value !== confirmPassword.value) {
+
+                confirmPassword.setCustomValidity(
+                    "Passwords do not match!"
+                );
+
+            } else {
+
+                confirmPassword.setCustomValidity("");
+
+            }
+        }
+
+        password.addEventListener("input", validatePassword);
+
+        confirmPassword.addEventListener("input", validatePassword);
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            message.textContent =
+                "Registration form validated successfully!";
+
+        });
+
+        form.addEventListener("reset", function() {
+
+            confirmPassword.setCustomValidity("");
+            message.textContent = "";
+
+        });
+
+        // Prevent selection of a future date of birth
+
+        const today = new Date();
+
+        const localDate = new Date(
+            today.getTime() - today.getTimezoneOffset() * 60000
+        ).toISOString().split("T")[0];
+
+        document.getElementById("dob").max = localDate;
+
+    </script>
+
+</body>
+</html>

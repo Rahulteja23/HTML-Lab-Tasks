@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechMart - Product Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #234e70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #bbb;
+            padding: 15px;
+        }
+
+        th {
+            background-color: #234e70;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #eaf2f8;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 6px;
+        }
+
+        .buy-link {
+            background-color: #198754;
+            color: white;
+            padding: 8px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .buy-link:hover {
+            background-color: #146c43;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        dt {
+            font-weight: bold;
+            color: #234e70;
+        }
+
+        dd {
+            margin-bottom: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .back-top {
+            color: #234e70;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #234e70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: #ffd166;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <header id="top">
+        <h1>TechMart Electronics</h1>
+        <p>Explore Our Latest Products</p>
+    </header>
+
+    <main>
+
+        <!-- 1. Product Catalog Table -->
+
+        <h2>Product Catalog</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th scope="col">Image</th>
+                    <th scope="col">Product Name</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Buy Link</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <!-- Product 1 -->
+
+                <tr>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=200"
+                             alt="Laptop computer"
+                             width="120">
+                    </td>
+
+                    <td>Laptop</td>
+
+                    <td>₹55,000</td>
+
+                    <td>
+                        <a href="#product1"
+                           class="buy-link"
+                           title="View laptop details">
+                            Buy
+                        </a>
+                    </td>
+                </tr>
+
+                <!-- Product 2 -->
+
+                <tr>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200"
+                             alt="Smartphone"
+                             width="120">
+                    </td>
+
+                    <td>Smartphone</td>
+
+                    <td>₹20,000</td>
+
+                    <td>
+                        <a href="#product2"
+                           class="buy-link"
+                           title="View smartphone details">
+                            Buy
+                        </a>
+                    </td>
+                </tr>
+
+                <!-- Product 3 -->
+
+                <tr>
+                    <td>
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200"
+                             alt="Wireless headphones"
+                             width="120">
+                    </td>
+
+                    <td>Wireless Headphones</td>
+
+                    <td>₹2,500</td>
+
+                    <td>
+                        <a href="#product3"
+                           class="buy-link"
+                           title="View headphones details">
+                            Buy
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <!-- 2. Laptop Details -->
+
+        <section id="product1">
+
+            <h2>Product 1: Laptop</h2>
+
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+                 alt="Laptop with display and keyboard"
+                 width="350"
+                 title="Laptop product image">
+
+            <p>
+                A high-performance laptop suitable for students,
+                programming, office work and entertainment.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt>Processor</dt>
+                <dd>Intel Core i5</dd>
+
+                <dt>RAM</dt>
+                <dd>16 GB</dd>
+
+                <dt>Storage</dt>
+                <dd>512 GB SSD</dd>
+
+                <dt>Display</dt>
+                <dd>15.6-inch Full HD</dd>
+
+                <dt>Operating System</dt>
+                <dd>Windows 11</dd>
+
+                <dt>Price</dt>
+                <dd>₹55,000</dd>
+            </dl>
+
+            <a href="#top" class="back-top">
+                Back to Top
+            </a>
+
+        </section>
+
+        <!-- 3. Smartphone Details -->
+
+        <section id="product2">
+
+            <h2>Product 2: Smartphone</h2>
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                 alt="Modern touchscreen smartphone"
+                 width="300"
+                 title="Smartphone product image">
+
+            <p>
+                A modern smartphone with excellent performance,
+                high-quality cameras and long battery life.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt>Display</dt>
+                <dd>6.5-inch AMOLED</dd>
+
+                <dt>RAM</dt>
+                <dd>8 GB</dd>
+
+                <dt>Storage</dt>
+                <dd>128 GB</dd>
+
+                <dt>Battery</dt>
+                <dd>5000 mAh</dd>
+
+                <dt>Camera</dt>
+                <dd>50 MP Rear Camera</dd>
+
+                <dt>Network</dt>
+                <dd>5G Supported</dd>
+
+                <dt>Price</dt>
+                <dd>₹20,000</dd>
+            </dl>
+
+            <a href="#top" class="back-top">
+                Back to Top
+            </a>
+
+        </section>
+
+        <!-- 4. Headphones Details -->
+
+        <section id="product3">
+
+            <h2>Product 3: Wireless Headphones</h2>
+
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                 alt="Over-ear wireless headphones"
+                 width="350"
+                 title="Wireless headphones product image">
+
+            <p>
+                Comfortable wireless headphones designed for music,
+                gaming, online classes and everyday use.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt>Connectivity</dt>
+                <dd>Bluetooth 5.3</dd>
+
+                <dt>Battery Life</dt>
+                <dd>Up to 40 Hours</dd>
+
+                <dt>Microphone</dt>
+                <dd>Built-in Microphone</dd>
+
+                <dt>Charging Port</dt>
+                <dd>USB Type-C</dd>
+
+                <dt>Warranty</dt>
+                <dd>1 Year</dd>
+
+                <dt>Price</dt>
+                <dd>₹2,500</dd>
+            </dl>
+
+            <a href="#top" class="back-top">
+                Back to Top
+            </a>
+
+        </section>
+
+        <!-- 5. Embedded Google Map -->
+
+        <section id="location">
+
+            <h2>Our Store Location</h2>
+
+            <p>
+                TechMart Electronics - Sample store location,
+                Hyderabad, Telangana, India.
+            </p>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Ameerpet,Hyderabad,Telangana,India&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                title="Google Map showing the sample store location in Ameerpet"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Ameerpet+Hyderabad"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open in Google Maps
+                </a>
+            </p>
+
+            <a href="#top" class="back-top">
+                Back to Top
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- 6. Footer -->
+
+    <footer>
+
+        <p>&copy; 2026 TechMart Electronics. All rights reserved.</p>
+
+        <p>
+            Contact:
+            <a href="mailto:techmart@example.com">
+                techmart@example.com
+            </a>
+        </p>
+
+        <a href="#top">Back to Top</a>
+
+    </footer>
+
+</body>
+</html>
