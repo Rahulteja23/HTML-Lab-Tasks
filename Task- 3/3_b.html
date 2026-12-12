@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Audio and Video</title>
+</head>
+<body>
+
+    <h1>Embedding Audio and Video in HTML5</h1>
+
+    <p>
+        HTML5 uses the <b>&lt;audio&gt;</b> and
+        <b>&lt;video&gt;</b> tags to embed multimedia files
+        directly without external plugins.
+    </p>
+
+    <!-- 1. Audio Section -->
+
+    <h2>1. Embedding Audio (&lt;audio&gt;)</h2>
+
+    <p>Click play below to listen to the drums sound:</p>
+
+    <audio controls>
+        <source src="https://tonejs.github.io/audio/drum-samples/breakbeat.mp3"
+                type="audio/mpeg">
+
+        Your browser does not support the HTML5 audio element.
+    </audio>
+
+    <hr>
+
+    <!-- 2. Video Section -->
+
+    <h2>2. Embedding Video (&lt;video&gt;)</h2>
+
+    <p>Click play below to watch the sample video clip:</p>
+
+    <video width="480" height="270" controls>
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                type="video/mp4">
+
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+                type="video/webm">
+
+        Your browser does not support the HTML5 video element.
+    </video>
+
+    <hr>
+
+</body>
+</html>

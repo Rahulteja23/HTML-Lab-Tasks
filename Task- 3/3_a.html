@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Semantic Tags</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.5;
+        }
+
+        header, nav, main, section, article, aside, footer, div {
+            border: 1px solid #999;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        header, footer {
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        nav a {
+            margin-right: 15px;
+            color: #0056b3;
+        }
+
+        .container {
+            display: flex;
+            gap: 12px;
+            border: none;
+            padding: 0;
+        }
+
+        main {
+            flex: 3;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #fafafa;
+        }
+
+        .highlight {
+            color: #0056b3;
+            font-weight: bold;
+        }
+
+        img {
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. Header -->
+    <header id="home">
+        <h1>Tech Insights Blog</h1>
+        <p>Exploring 
+            <span class="highlight">HTML5 Semantic Elements</span>
+        </p>
+    </header>
+
+    <!-- 2. Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <!-- 3. Div -->
+    <div class="container">
+
+        <!-- 4. Main Content -->
+        <main>
+
+            <!-- 5. Section -->
+            <section id="articles">
+                <h2>Featured Web Development Article</h2>
+
+                <!-- 6. Article -->
+                <article>
+                    <h3>Why Semantic HTML Matters</h3>
+
+                    <p>
+                        Semantic tags clearly describe their meaning 
+                        to both the browser and the developer.
+
+                        Unlike a generic 
+                        <span class="highlight">&lt;div&gt;</span>,
+                        tags like
+                        <span class="highlight">&lt;article&gt;</span>
+                        and
+                        <span class="highlight">&lt;nav&gt;</span>
+                        improve accessibility and search engine optimization.
+                    </p>
+
+                    <!-- 7. Figure & 8. Figcaption -->
+                    <figure>
+                        <img src="https://picsum.photos/350/150"
+                             alt="Sample illustrative photograph"
+                             width="350"
+                             height="150">
+
+                        <figcaption>
+                            Fig 1. Sample image demonstrating the figure element.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics"
+                           target="_blank" rel="noopener noreferrer">
+                            Read More About Semantic HTML
+                        </a>
+                    </p>
+                </article>
+            </section>
+
+            <!-- About Section -->
+            <section id="about">
+                <h2>About Us</h2>
+                <p>
+                    Tech Insights Blog provides information about
+                    web development, HTML5, CSS and modern technologies.
+                </p>
+            </section>
+
+        </main>
+
+        <!-- 9. Aside -->
+        <aside>
+            <h3>Related Links</h3>
+
+            <ul>
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+                       target="_blank" rel="noopener noreferrer">
+                        HTML5 Reference
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
+                       target="_blank" rel="noopener noreferrer">
+                        CSS Flexbox Guide
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3.org/WAI/"
+                       target="_blank" rel="noopener noreferrer">
+                        Web Accessibility
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <!-- 10. Footer -->
+    <footer>
+        <p>
+            <span class="highlight">HTML5</span>.
+        </p>
+
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+</html>
