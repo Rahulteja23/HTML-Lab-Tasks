@@ -1,0 +1,54 @@
+/* Basic Styling */
+body {
+    background-color: #8dcccc;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+/* Element Selector */
+p {
+    color: darkblue;
+    line-height: 1.6;
+}
+
+/* ID Selector */
+#introduction {
+    background-color: lightblue;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Class Selector */
+.highlight {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+/* Attribute Selector */
+a[href*="http"] {
+    color: purple;
+    text-decoration: none;
+}
+
+/* Pseudo-class Selector */
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Pseudo-element Selector */
+p::first-letter {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* nth-child Selector */
+li:nth-child(even) {
+    background-color: lightgray;
+}
+
+/* Before Pseudo-element */
+h2::before {
+    content: "★ ";
+    color: orange;
+}

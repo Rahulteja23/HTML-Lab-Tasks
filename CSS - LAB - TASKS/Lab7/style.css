@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+}
+
+header, footer {
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 { color: darkblue; }
+p { line-height: 1.6; }
+
+/* Font Properties */
+.family { font-family: Georgia, serif; }
+.size { font-size: 24px; }
+.weight { font-weight: bold; }
+.style { font-style: italic; }
+
+/* Text Alignment */
+.left { text-align: left; }
+.center { text-align: center; }
+.right { text-align: right; }
+
+/* Text Decoration */
+.underline { text-decoration: underline; }
+.strike { text-decoration: line-through; }
+
+/* Text Transformation */
+.uppercase { text-transform: uppercase; }
+.lowercase { text-transform: lowercase; }
+.capitalize { text-transform: capitalize; }
+
+/* Text Spacing */
+.letter { letter-spacing: 5px; }
+.word { word-spacing: 12px; }
+
+/* Google Font */
+.custom {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: darkgreen;
+}
